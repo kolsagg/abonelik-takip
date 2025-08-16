@@ -1,0 +1,109 @@
+{
+	"meta": {
+		"generatedAt": "2025-08-16T17:34:28.440Z",
+		"tasksAnalyzed": 12,
+		"totalTasks": 12,
+		"analysisCount": 12,
+		"thresholdScore": 5,
+		"projectName": "Taskmaster",
+		"usedResearch": true
+	},
+	"complexityAnalysis": [
+		{
+			"taskId": 1,
+			"taskTitle": "Proje Kurulumu ve Temel Yapılandırma",
+			"complexityScore": 5,
+			"recommendedSubtasks": 7,
+			"expansionPrompt": "Proje kurulumu için Next.js 14 App Router yapılandırması, TypeScript entegrasyonu, Tailwind CSS kurulumu, shadcn-ui ve Lucide React ikonlarının entegrasyonu, ESLint ve Prettier konfigürasyonları, proje klasör yapısının oluşturulması ve VS Code eklentilerinin kurulumu adımlarını detaylandır.",
+			"reasoning": "Next.js 14, TypeScript ve Tailwind CSS gibi modern teknolojilerin kurulumu standart ancak dikkat gerektiren adımlar içerir. shadcn-ui ve ikon entegrasyonu, ESLint/Prettier konfigürasyonu ve klasör yapısı oluşturma gibi işlemler karmaşıklığı artırır. Ancak bu adımlar genellikle iyi dokümante edilmiş ve yaygın uygulanan işlemlerdir[1][2][3][5]."
+		},
+		{
+			"taskId": 2,
+			"taskTitle": "TypeScript Veri Modellerinin Tanımlanması",
+			"complexityScore": 3,
+			"recommendedSubtasks": 4,
+			"expansionPrompt": "Subscription ve PaymentMethod modellerinin TypeScript arayüzleri olarak tanımlanması, enum değerlerinin belirlenmesi, tarih alanlarının Date tipi ile yapılandırılması ve örnek veri objeleri ile tip doğrulama adımlarını detaylandır.",
+			"reasoning": "TypeScript arayüzlerinin tanımlanması nispeten düşük karmaşıklıkta bir görevdir ancak doğru enum kullanımı ve tarih tiplerinin yönetimi için dikkat gerektirir. Uygulama genelinde tip güvenliği için kritik bir adımdır ve testlerle desteklenmelidir."
+		},
+		{
+			"taskId": 3,
+			"taskTitle": "State Management ve LocalStorage Utility Fonksiyonları",
+			"complexityScore": 7,
+			"recommendedSubtasks": 6,
+			"expansionPrompt": "React Context API ve useReducer ile Subscription ve PaymentMethod için durum yönetimi kurulumu, CRUD işlemlerinin implementasyonu, localStorage için veri okuma/yazma fonksiyonlarının geliştirilmesi, JSON parse/stringify optimizasyonu, veri validasyonu ve hata yönetimi adımlarını detaylandır.",
+			"reasoning": "Durum yönetimi ve localStorage entegrasyonu, performans ve veri tutarlılığı açısından karmaşık olabilir. useReducer ile CRUD işlemlerinin doğru kurulması, veri validasyonu ve hata yönetimi ek karmaşıklık getirir. Bu görev, uygulamanın temel veri akışını etkilediği için yüksek dikkat gerektirir."
+		},
+		{
+			"taskId": 4,
+			"taskTitle": "Temel Layout ve Navigasyon Bileşenlerinin Oluşturulması",
+			"complexityScore": 6,
+			"recommendedSubtasks": 5,
+			"expansionPrompt": "shadcn-ui temel bileşenlerinin projeye entegrasyonu, responsive header ve navigasyon bar tasarımı, Lucide React ikonlarının kullanımı, navigasyonun 3 tıkla erişim sağlayacak şekilde düzenlenmesi ve farklı ekran boyutlarında test edilmesi adımlarını detaylandır.",
+			"reasoning": "UI bileşenlerinin entegrasyonu ve responsive navigasyon tasarımı orta düzeyde karmaşıklık taşır. Kullanıcı deneyimi için navigasyonun etkin ve erişilebilir olması önemlidir. Görsel tutarlılık ve responsive testler ek iş yükü oluşturur."
+		},
+		{
+			"taskId": 5,
+			"taskTitle": "Ödeme Yöntemi Yönetimi CRUD İşlemleri",
+			"complexityScore": 7,
+			"recommendedSubtasks": 6,
+			"expansionPrompt": "Ödeme yöntemi listesinin gösterilmesi, yeni ödeme yöntemi ekleme formu oluşturulması, düzenleme ve silme işlemleri için modal/sayfa tasarımı, form validasyonu, localStorage ve Context API ile veri senkronizasyonu adımlarını detaylandır.",
+			"reasoning": "CRUD işlemleri UI ve işlevsellik açısından karmaşıktır. Form validasyonu ve modal yönetimi ek zorluklar getirir. localStorage ve Context API ile senkronizasyonun doğru yapılması veri tutarlılığı için kritiktir."
+		},
+		{
+			"taskId": 6,
+			"taskTitle": "Abonelik Yönetimi CRUD İşlemleri",
+			"complexityScore": 8,
+			"recommendedSubtasks": 7,
+			"expansionPrompt": "Abonelik listesinin ana panelde gösterilmesi, yeni abonelik ekleme formu hazırlanması, düzenleme ve silme işlemleri, form alanlarının (abonelik adı, fiyat, para birimi, fatura döngüsü, başlangıç tarihi, kategori, ödeme yöntemi) oluşturulması, form validasyonu ve tarih formatlama adımlarını detaylandır.",
+			"reasoning": "Abonelik CRUD işlemleri, çok sayıda form alanı ve validasyon gerektirdiği için yüksek karmaşıklık taşır. Farklı para birimleri ve fatura döngüleri gibi değişkenlerin yönetimi ve localStorage senkronizasyonu ek zorluklar yaratır."
+		},
+		{
+			"taskId": 7,
+			"taskTitle": "Ana Panel ve Dashboard Bileşenlerinin Oluşturulması",
+			"complexityScore": 7,
+			"recommendedSubtasks": 6,
+			"expansionPrompt": "Aylık ve yıllık toplam maliyet hesaplama, yaklaşan ödeme tarihlerini listeleme, kategori bazlı harcama dağılımı için grafik entegrasyonu (Chart.js veya Recharts), performans için hesaplamaların memoize edilmesi ve responsive tasarım testleri adımlarını detaylandır.",
+			"reasoning": "Dashboard bileşenleri veri hesaplama, görselleştirme ve performans optimizasyonu içerdiğinden orta-yüksek karmaşıklıktadır. Grafik entegrasyonu ve responsive tasarım testleri ek iş yükü getirir."
+		},
+		{
+			"taskId": 8,
+			"taskTitle": "Arama, Filtreleme ve Sıralama Özelliklerinin Eklenmesi",
+			"complexityScore": 6,
+			"recommendedSubtasks": 5,
+			"expansionPrompt": "Kategori bazlı dropdown filtreleme, isim bazlı arama inputu, fiyat ve tarih alanlarında sıralama seçenekleri eklenmesi, filtre ve arama kriterlerinin state yönetimi ile kontrolü ve kombinasyonlu testlerin yapılması adımlarını detaylandır.",
+			"reasoning": "Filtreleme, arama ve sıralama fonksiyonları UI ve state yönetimi açısından orta düzey karmaşıklıktadır. Performans ve kullanıcı deneyimi için dikkatli test gerektirir."
+		},
+		{
+			"taskId": 9,
+			"taskTitle": "Responsive Tasarım ve Görsel İyileştirmeler",
+			"complexityScore": 5,
+			"recommendedSubtasks": 4,
+			"expansionPrompt": "Tailwind CSS responsive sınıflarının kullanımı, önemli bilgilerin görsel olarak öne çıkarılması, CSS transition ve shadcn-ui animasyon özelliklerinin entegrasyonu, opsiyonel dark mode desteği ve farklı cihazlarda UI testleri adımlarını detaylandır.",
+			"reasoning": "Responsive tasarım ve görsel iyileştirmeler genellikle standart uygulamalar içerir. Animasyon ve dark mode opsiyonel olup karmaşıklığı orta seviyede tutar. UI testleri kullanıcı deneyimi için önemlidir."
+		},
+		{
+			"taskId": 10,
+			"taskTitle": "Import/Export ve Veri Yedekleme Özelliklerinin Geliştirilmesi",
+			"complexityScore": 6,
+			"recommendedSubtasks": 5,
+			"expansionPrompt": "JSON formatında veri export ve import fonksiyonlarının geliştirilmesi, import sırasında veri validasyonu ve hata yönetimi, kullanıcıya yedekleme ve geri yükleme seçeneklerinin sunulması ve localStorage senkronizasyonu adımlarını detaylandır.",
+			"reasoning": "Veri import/export işlemleri veri doğruluğu ve hata yönetimi açısından orta düzey karmaşıklık taşır. Kullanıcı deneyimi için hata uyarıları ve senkronizasyon kritik önemdedir."
+		},
+		{
+			"taskId": 11,
+			"taskTitle": "Güvenlik ve Veri Doğrulama Önlemlerinin Uygulanması",
+			"complexityScore": 7,
+			"recommendedSubtasks": 5,
+			"expansionPrompt": "Next.js built-in güvenlik özelliklerinin kullanımı, form validasyonları ve sanitizasyon, localStorage veri bütünlüğünün sağlanması, XSS koruması için testlerin yapılması ve hassas veri saklamama politikalarının uygulanması adımlarını detaylandır.",
+			"reasoning": "Güvenlik önlemleri uygulamanın kritik bir parçasıdır ve form validasyonu, XSS koruması gibi konular yüksek dikkat ve test gerektirir. localStorage veri bütünlüğü de karmaşıklığı artırır."
+		},
+		{
+			"taskId": 12,
+			"taskTitle": "Proje Sonrası Test, Optimizasyon ve Yayınlama",
+			"complexityScore": 6,
+			"recommendedSubtasks": 5,
+			"expansionPrompt": "Uygulamanın fonksiyonel ve UI testlerinin yapılması, performans iyileştirmeleri, Vercel için yapılandırma dosyalarının hazırlanması, deploy işlemi ve opsiyonel domain ayarlarının yapılması adımlarını detaylandır.",
+			"reasoning": "Test, optimizasyon ve yayınlama adımları proje tamamlandıktan sonra yapılır ve genellikle standart süreçlerdir. Ancak kapsamlı testler ve performans iyileştirmeleri orta düzey karmaşıklık yaratır."
+		}
+	]
+}

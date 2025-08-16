@@ -1,24 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 💳 Abonelik Takip
 
-## Getting Started
+Modern ve güvenli kişisel abonelik yönetimi uygulaması. Next.js 15, TypeScript ve Tailwind CSS ile geliştirilmiştir.
 
-First, run the development server:
+## ✨ Özellikler
+
+- 📊 **Dashboard**: Toplam maliyet, yaklaşan ödemeler ve detaylı istatistikler
+- 💳 **Abonelik Yönetimi**: CRUD işlemleri, kategori filtreleme, durum yönetimi
+- 💰 **Ödeme Yöntemi Takibi**: Kredi kartı, banka hesabı ve diğer ödeme yöntemleri
+- 🔍 **Gelişmiş Filtreleme**: Arama, sıralama ve kategori bazlı filtreleme
+- 📤 **Veri Yönetimi**: JSON export/import, veri yedekleme
+- 🎨 **Modern UI**: Responsive tasarım, dark/light mode desteği
+- 🔒 **Güvenlik**: Veri validation, XSS koruması, güvenli localStorage
+- ⚡ **Performance**: Bundle optimization, lazy loading, image optimization
+
+## 🚀 Kurulum
+
+### Development
 
 ```bash
+# Repository'yi klonlayın
+git clone https://github.com/your-username/abonelik-takip.git
+cd abonelik-takip
+
+# Dependencies'leri kurun
+npm install
+
+# Development server'ı başlatın
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+[http://localhost:3000](http://localhost:3000) adresinden uygulamaya erişebilirsiniz.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Production Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+# Production build
+npm run build
+
+# Production server
+npm start
+```
+
+## 📦 Deployment
+
+### Vercel (Önerilen)
+
+Uygulama Vercel için optimize edilmiştir. Detaylı deployment rehberi için:
+
+📖 **[DEPLOYMENT.md](./DEPLOYMENT.md)** dosyasını inceleyin.
+
+#### Hızlı Deploy
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/your-username/abonelik-takip)
+
+### Diğer Platformlar
+
+- **Netlify**: Next.js Netlify adapter kullanın
+- **Railway**: Otomatik deployment desteği
+- **DigitalOcean App Platform**: Next.js template'i
 
 ## Learn More
 
